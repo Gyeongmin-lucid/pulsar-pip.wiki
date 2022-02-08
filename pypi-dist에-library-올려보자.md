@@ -9,7 +9,7 @@
 1. bin 파일 위치 확인  
 ```
 pip show twine
-``
+```
 
 2. 아마도 User path에 설치되었을 것 같음 
 ```
