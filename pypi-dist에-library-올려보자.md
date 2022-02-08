@@ -1,7 +1,7 @@
 > 실행하기전에
 > setup.py의 버젼 확인하고 실행하자  
 
-1. python3 setup.py sdist
+1. python3 setup.py sdist   or python3 setup.py bdist_wheel
 2. pip3 install twine
 3. twine upload dist/*
 
