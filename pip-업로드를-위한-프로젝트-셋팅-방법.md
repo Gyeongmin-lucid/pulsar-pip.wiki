@@ -1,7 +1,8 @@
-들어가기 이전 세개의 파일 준비  
+들어가기 이전 4개의 파일 준비  
 1. README.md  
 2. LICENSE.txt (그냥 MIT)  
 3. setup.py  
+4. setup.cfg
 
 ## 프로젝트 구조
 
